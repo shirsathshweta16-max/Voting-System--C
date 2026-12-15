@@ -12,7 +12,7 @@ This is a simple Voting System developed using C programming.
 ## Technology Used
 - C Programming
 
-  ##  How to Run
+ ##  How to Run
 
 1. Download the project file.
 2. Open it in a C compiler.
